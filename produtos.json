@@ -1,11 +1,5 @@
 {
-  "1": {
-    "descricao": "COMBO BURGER93 CLASSIC CHEDDAR AMPM 1UN"
-  },
-  "2": {
-    "descricao": "ISOTONICO ENGOV RED HITS MORANGO 250ML"
-  },
-  "3": {
-    "descricao": "SUCO POMARIS NATURAL CAJU 300ML"
+  "0123456789": {
+    "descricao": "TESTE GITHUB"
   }
 }
